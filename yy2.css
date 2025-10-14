@@ -1,0 +1,1086 @@
+:root {
+    --accent: #0b6cff;
+    --muted: #6b7786;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+}
+
+.first-section {
+    background-color: #F6F8FF;
+}
+
+* {
+    box-sizing: inherit
+}
+
+/* HERO layout */
+.hero-section {
+    padding-top: 48px;
+    padding-bottom: 48px
+}
+
+.browse-section {
+    background: #18141c;
+    color: #fff;
+}
+.browse-section h3 {
+    font-size: 1.3rem;
+}
+.browse-section ul {
+    font-size: 1.08rem;
+    margin-bottom: 0;
+}
+.browse-card {
+    background: #232129;
+    color: #fff;
+    border-radius: 24px;
+    margin-bottom: 1.5rem;
+}
+.browse-card h4 {
+    font-size: 1.18rem;
+    font-weight: 700;
+}
+.site-footer a {
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+.site-footer {
+    background: #161616;
+    color: #ffffff;
+    height: 500px;
+    margin-top: 50px;
+    padding-top: 100px;
+    justify-content: center;
+}
+/* Responsive footer layout */
+@media (max-width: 991.98px) {
+    .site-footer {
+        padding-top: 40px;
+        height: auto;
+    }
+    .site-footer .row {
+        flex-direction: column;
+        gap: 2rem;
+    }
+    .site-footer .col-lg-3,
+    .site-footer .col-lg-2 {
+        max-width: 100%;
+        flex: 0 0 100%;
+        margin-bottom: 2rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .site-footer {
+        padding-top: 24px;
+        padding-bottom: 24px;
+        height: auto;
+    }
+    .site-footer .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    .site-footer h6 {
+        font-size: 1.1rem;
+    }
+    .site-footer .row {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    .site-footer .col-lg-3,
+    .site-footer .col-lg-2,
+    .site-footer .col-md-6 {
+        max-width: 100%;
+        flex: 0 0 100%;
+        margin-bottom: 1.5rem;
+    }
+    .site-footer .social-list li {
+        font-size: 0.98rem;
+    }
+    .site-footer .d-flex.flex-column.flex-md-row {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 1rem;
+    }
+    .site-footer .d-flex.align-items-center.gap-3 {
+        flex-direction: row;
+        gap: 0.5rem;
+        margin-bottom: 1rem;
+    }
+    .site-footer .mt-3.mt-md-0 {
+        margin-top: 0 !important;
+    }
+    .site-footer .me-3 {
+        margin-right: 1rem !important;
+    }
+}
+.site-footer h6 {
+    color: #fff;
+}
+
+.site-footer .social-list li {
+    margin-bottom: 0.5rem;
+}
+
+.site-footer .small {
+    color: rgba(255, 255, 255, 0.6);
+}
+.stats-section {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url("https://a5.behance.net/a022e7930f34a334b2e2fb09c012d88f7d14ed6c/img/hire/hire-bg.webp");
+    color: #fff;
+}
+.stats-card {
+    background: #232129;
+    color: #fff;
+    border-radius: 24px;
+    margin-bottom: 1.5rem;
+}
+@media (max-width: 991.98px) {
+    .browse-section .row > div {
+        margin-bottom: 2rem;
+    }
+    .stats-card {
+        margin-bottom: 1rem;
+    }
+}
+@media (max-width: 575.98px) {
+    .browse-card, .stats-card {
+        border-radius: 16px;
+        padding: 1rem;
+    }
+    .browse-section h3, .browse-card h4 {
+        font-size: 1rem;
+    }
+}
+
+.catalyst {
+    box-sizing: border-box;
+    align-items: center;
+    background: var(--be-bg-primary);
+    border: var(--be-sp-px) solid var(--be-border-secondary);
+    border-radius: var(--be-sp-5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: var(--be-sp-48);
+    max-width: 1200px;
+    padding: var(--be-sp-20) var(--be-sp-10);
+    width: 100%;
+}
+
+.small-area {
+    margin-top: 30px;
+    margin-bottom: 50px;
+    font-family: acumin-pro-wide, "Acumin Pro Wide", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    max-width: 660px;
+    text-align: center;
+    box-sizing: border-box;
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: -0.03em;
+    line-height: 1.333em;
+}
+
+
+.how-wrapper .how-steps {
+    align-items: stretch;
+}
+
+.how-wrapper .how-steps>.how-card {
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 170px;
+}
+
+/* keep icon/title fixed size, push description to the bottom so heights match visually */
+.how-card .how-icon {
+    flex: 0 0 auto;
+    margin-bottom: .75rem;
+}
+
+.how-card .how-title {
+    flex: 0 0 auto;
+    margin-bottom: .5rem;
+}
+
+.how-card .how-desc {
+    flex: 1 1 auto;
+    margin-top: .25rem;
+}
+
+/* responsive: remove fixed min-height when stacked */
+@media (max-width: 991.98px) {
+    .how-wrapper .how-steps>.how-card {
+        min-height: auto;
+        padding: 1rem;
+    }
+}
+
+/* HOW IT WORKS styles */
+.how-section {
+    background: linear-gradient(180deg, #fbfdff 0%, #ffffff 60%);
+}
+
+.how-kicker {
+    font-size: 0.95rem;
+    text-decoration: none;
+}
+
+.how-head {
+    line-height: 1;
+    color: #0b0b0b;
+}
+
+/* layout for the three horizontal cards */
+.how-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.how-steps {
+    display: flex;
+    gap: 1.25rem;
+    align-items: stretch;
+}
+
+/* card */
+.how-card {
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid rgba(16, 24, 40, 0.06);
+    box-shadow: 0 6px 18px rgba(16, 24, 40, 0.04);
+    min-width: 0;
+    /* prevent overflow in flex */
+}
+
+/* active style */
+.how-card--active {
+    border: 2px solid #0057FF;
+    box-shadow: 0 10px 30px rgba(11, 110, 255, 0.12);
+    transform: translateY(-2px);
+}
+
+@media (max-width: 575.98px) {
+    .fried {
+        padding-top: 20px;
+        padding-bottom: 20px;
+        min-height: 40vh;
+    }
+
+    .fried .cards {
+        max-width: 98vw;
+        padding: 1rem;
+        border-radius: 10px;
+    }
+
+    .fried h1 {
+        font-size: 1.6rem;
+    }
+
+    .small-area {
+        font-size: 1rem;
+    }
+}
+
+/* connector line that runs behind the cards and points to the right with an arrow */
+.how-connector {
+    position: absolute;
+    left: 2%;
+    right: 4%;
+    top: 54%;
+    height: 2px;
+    background: linear-gradient(90deg, rgba(0, 87, 255, 0.12), rgba(0, 87, 255, 0.04));
+    z-index: 0;
+}
+
+/* arrowhead on the right */
+.how-connector::after {
+    content: "";
+    position: absolute;
+    right: -28px;
+    top: 50%;
+    transform: translateY(-50%) rotate(0deg);
+    border: 10px solid transparent;
+    border-left-color: rgba(0, 87, 255, 0.14);
+}
+
+/* ensure cards sit above connector */
+.how-card {
+    position: relative;
+    z-index: 2;
+}
+
+/* responsive: stack on small */
+@media (max-width: 991.98px) {
+    .how-steps {
+        flex-direction: column;
+    }
+
+    .how-connector {
+        display: none;
+    }
+
+    .how-card {
+        text-align: center;
+    }
+
+    .how-card .how-desc {
+        text-align: center;
+    }
+
+    .how-card .how-icon {
+        margin: 0 auto;
+    }
+}
+
+/* tighten spacing on very small screens */
+@media (max-width: 575.98px) {
+    .how-card {
+        padding: 1rem;
+    }
+
+    .how-head {
+        font-size: clamp(22px, 6.6vw, 36px);
+    }
+}
+
+.keen {
+    padding: 10px 22px 12px;
+    box-sizing: border-box;
+    align-items: center;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    max-width: 1180px
+}
+
+/* Title */
+.hero-title {
+    font-weight: 800;
+    margin: 0 auto;
+    line-height: 0.95;
+    font-size: clamp(32px, 7.5vw, 76px);
+    letter-spacing: -0.02em;
+    color: #0b0b0b;
+    max-width: 980px;
+}
+
+/* subtitle */
+.hero-sub {
+    color: var(--muted);
+    font-size: clamp(14px, 1.6vw, 16px);
+    margin-bottom: 1.25rem
+}
+
+/* SEARCH PILL */
+.search-pill {
+    background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+    border-radius: 999px;
+    padding: 6px;
+    width: 100%;
+    max-width: 900px;
+    align-items: center;
+    border: 1px solid rgba(11, 110, 255, 0.12);
+    display: flex;
+}
+
+.pill-left {
+    border-radius: 999px;
+    margin: 0;
+    padding: 10px 14px;
+    white-space: nowrap;
+    background: rgba(11, 110, 255, 0.08);
+    color: var(--accent);
+    border: 0;
+    font-weight: 600;
+    box-shadow: none;
+}
+
+.pill-input {
+    border: 0;
+    background: transparent;
+    padding: 14px 16px;
+    font-size: 1rem;
+    box-shadow: none;
+    outline: none;
+    min-width: 0;
+}
+
+.pill-go {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--accent);
+    border: 0;
+    box-shadow: 0 6px 20px rgba(11, 110, 255, 0.14);
+}
+
+/* small note */
+.terms-note a {
+    color: var(--muted);
+    text-decoration: underline;
+    text-decoration-thickness: 1px
+}
+
+/* Category cards row */
+.category-cards {
+    margin-top: 24px;
+}
+
+.cat-card {
+    position: relative;
+    height: 220px;
+    display: block;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.cat-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .28s ease;
+}
+
+.cat-card:hover img {
+    transform: scale(1.03);
+}
+
+/* dark overlay with title centered */
+.cat-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.15) 10%, rgba(0, 0, 0, 0.45) 70%);
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.1rem;
+    text-align: center;
+    padding: 1rem;
+}
+
+.cat-overlay span {
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* responsive adjustments */
+@media (max-width: 1199.98px) {
+    .cat-card {
+        height: 200px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .hero-section {
+        padding-top: 36px;
+        padding-bottom: 36px
+    }
+
+    .pill-input {
+        padding: 12px
+    }
+
+    .cat-card {
+        height: 160px;
+    }
+
+    .container {
+        padding-left: 1rem;
+        padding-right: 1rem
+    }
+}
+
+/* ensure no horizontal overflow */
+html,
+body,
+.container,
+header {
+    overflow-x: hidden
+}
+
+/* ====== hire-section (second section) ====== */
+.hire-section {
+    background: linear-gradient(180deg, #f6f8ff 0%, #ffffff 60%);
+}
+.fried {
+    min-height: 60vh;
+    background-color: #F6F8FF;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fried .cards {
+    background-color: white;
+    margin-top: 0;
+    width: 100%;
+    max-width: 600px;
+    border-radius: 16px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 575.98px) {
+    .fried {
+        padding-top: 20px;
+        padding-bottom: 20px;
+        min-height: 40vh;
+    }
+    .fried .cards {
+        max-width: 98vw;
+        padding: 1rem;
+        border-radius: 10px;
+    }
+    .fried h1 {
+        font-size: 1.6rem;
+    }
+    .small-area {
+        font-size: 1rem;
+    }
+}
+
+.testimonial-card {
+    min-width: 260px;
+    max-width: 360px;
+    width: min(90vw, 340px);
+    background: #fff;
+    border-radius: 12px;
+    padding: 1rem;
+    flex: 0 0 auto;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.04);
+}
+
+/* Horizontal scroll + snap for freelancer cards */
+.freelancer-scroll-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.freelancer-scroll {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory;
+    padding: 8px 0 16px;
+    gap: 1rem;
+    display: flex;
+    align-items: stretch;
+}
+
+/* optionally show a thin scrollbar */
+.freelancer-scroll::-webkit-scrollbar {
+    height: 10px;
+}
+
+.freelancer-scroll::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.10);
+    border-radius: 999px;
+}
+
+.freelancer-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(0, 0, 0, 0.10) transparent;
+}
+
+/* make each card snap and size like the carousel layout */
+.freelancer-card {
+    scroll-snap-align: start;
+    flex: 0 0 calc((100% - 4rem) / 5);
+    /* 5 visible on wide screens */
+    max-width: calc((100% - 4rem) / 5);
+    min-width: calc((100% - 4rem) / 5);
+}
+
+/* responsive breakpoints */
+@media (max-width: 1399.98px) {
+    .freelancer-card {
+        flex: 0 0 calc((100% - 3rem) / 4);
+        max-width: calc((100% - 3rem) / 4);
+    }
+}
+
+@media (max-width: 991.98px) {
+    .freelancer-card {
+        flex: 0 0 calc((100% - 2rem) / 3);
+        max-width: calc((100% - 2rem) / 3);
+    }
+}
+
+@media (max-width: 575.98px) {
+    .freelancer-card {
+        flex: 0 0 80%;
+        max-width: 80%;
+    }
+
+    .freelancer-scroll {
+        padding-left: 1rem;
+        padding-right: 1rem;
+        gap: .75rem;
+    }
+}
+
+/* hide old carousel controls if still present */
+.carousel-control-prev,
+.carousel-control-next {
+    display: none !important;
+}
+
+/* ensure no overflow from children
+.freelancer-scroll-wrapper,
+.freelancer-scroll,
+.freelancer-card {
+    box-sizing: border-box;
+    max-width: 100%;
+} */
+
+
+.testimonial-card p {
+    margin-bottom: 0;
+}
+
+.testimonial-card img {
+    object-fit: cover;
+}
+
+/* Freelancer carousel */
+.freelancer-carousel .freelancer-filter .nav-link {
+    color: #6b7786;
+}
+
+.freelancer-carousel .freelancer-filter .nav-link.active {
+    color: #111;
+    font-weight: 600;
+}
+
+.carousel-row {
+    overflow: hidden;
+    align-items: stretch;
+}
+
+/* card */
+.freelancer-card {
+    flex: 0 0 calc((100% - 4*16px) / 5);
+    /* default 5 cards per row on wide screens */
+    max-width: calc((100% - 4*16px) / 5);
+    background: #fff;
+    border: 1px solid rgba(16, 24, 40, 0.06);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(16, 24, 40, 0.04);
+    display: flex;
+    flex-direction: column;
+}
+
+/* adjust spacing inside card */
+.freelancer-card .card-media {
+    position: relative;
+    height: 120px;
+    overflow: hidden;
+    background: #f6f7f9;
+}
+
+.freelancer-card .card-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .28s ease;
+}
+
+.freelancer-card:hover .card-media img {
+    transform: scale(1.03);
+}
+
+/* PRO badge top-left */
+.freelancer-card .badge-pro {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    background: #0057ff;
+    color: #fff;
+    font-weight: 700;
+    font-size: .75rem;
+    padding: 4px 8px;
+    border-radius: 999px;
+    box-shadow: 0 6px 18px rgba(11, 110, 255, 0.12);
+}
+
+/* avatar circle overlapping */
+.freelancer-card .avatar {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -22px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #fff;
+    box-shadow: 0 8px 18px rgba(16, 24, 40, 0.12);
+    background: #fff;
+}
+
+.freelancer-card .avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* body */
+.freelancer-card .card-body {
+    padding: 36px 14px 16px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.freelancer-card h5 {
+    font-size: 1rem;
+    margin-bottom: 0;
+    font-weight: 700;
+}
+
+.freelancer-card .projects-count .badge {
+    font-weight: 600;
+    color: #0057ff;
+    background: #fff;
+}
+
+/* controls styling */
+.carousel-control-prev,
+.carousel-control-next {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #fff;
+    border: 1px solid rgba(16, 24, 40, 0.06);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 18px rgba(16, 24, 40, 0.06);
+    top: 55%;
+    transform: translateY(-50%);
+}
+
+.carousel-control-prev {
+    left: auto;
+    position: absolute;
+    right: 74px;
+}
+
+.carousel-control-next {
+    right: auto;
+    position: absolute;
+    left: 74px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(0.1) saturate(200%);
+}
+
+/* responsive breakpoints: change number of visible cards */
+@media (max-width: 1399.98px) {
+    .freelancer-card {
+        flex: 0 0 calc((100% - 3*16px) / 4);
+        max-width: calc((100% - 3*16px) / 4);
+    }
+
+    /* 4 on xl */
+}
+
+@media (max-width: 991.98px) {
+    .freelancer-card {
+        flex: 0 0 calc((100% - 2*12px) / 3);
+        max-width: calc((100% - 2*12px) / 3);
+    }
+
+    /* 3 on md */
+    .carousel-control-prev,
+    .carousel-control-next {
+        display: none;
+    }
+
+    /* hide arrows on small */
+}
+
+@media (max-width: 575.98px) {
+    .freelancer-card {
+        flex: 0 0 calc(100% / 1);
+        max-width: 100%;
+    }
+
+    .freelancer-card .card-media {
+        height: 140px;
+    }
+
+    .freelancer-card .avatar {
+        bottom: -26px;
+        width: 64px;
+        height: 64px;
+    }
+}
+
+/* ensure carousel rows and cards don't overflow page */
+.freelancer-carousel,
+.carousel-row,
+.freelancer-card {
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+/* features */
+.features-list .feature-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(11, 110, 255, 0.06);
+    flex-shrink: 0;
+}
+
+.features-list .feature-icon svg {
+    display: block;
+}
+
+/* orbit graphic */
+.orbit {
+    position: relative;
+    width: clamp(260px, 42vw, 480px);
+    height: clamp(260px, 42vw, 480px);
+    display: inline-block;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, rgba(11, 110, 255, 0.08), rgba(11, 110, 255, 0.02) 50%, transparent 60%);
+    box-shadow: inset 0 24px 80px rgba(11, 110, 255, 0.03);
+}
+
+/* dotted orbit rings */
+.orbit::before,
+.orbit::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+.orbit::before {
+    width: 75%;
+    height: 75%;
+    border: 2px dashed rgba(11, 110, 255, 0.15);
+}
+
+.orbit::after {
+    width: 45%;
+    height: 45%;
+    border: 2px dashed rgba(11, 110, 255, 0.10);
+}
+
+/* center dot */
+.orbit-center {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.center-dot {
+    width: clamp(64px, 10vw, 96px);
+    height: clamp(64px, 10vw, 96px);
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #0b6cff 0%, #0057ff 60%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 12px 36px rgba(11, 110, 255, 0.18);
+}
+
+/* avatars */
+.avatar {
+    position: absolute;
+    width: clamp(48px, 6.2vw, 72px);
+    height: clamp(48px, 6.2vw, 72px);
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid rgba(255, 255, 255, 0.9);
+    box-shadow: 0 10px 24px rgba(16, 24, 40, 0.12);
+    background: #fff;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* place 8 avatars around circle (tweak positions if needed) */
+.avatar.a1 {
+    left: 50%;
+    top: 6%;
+    transform: translate(-50%, 0%);
+}
+
+.avatar.a2 {
+    right: 6%;
+    top: 20%;
+    transform: translate(0%, -0%);
+}
+
+.avatar.a3 {
+    right: 6%;
+    top: 55%;
+    transform: translate(0%, -50%);
+}
+
+.avatar.a4 {
+    right: 18%;
+    bottom: 6%;
+    transform: translate(0%, 0%);
+}
+
+.avatar.a5 {
+    left: 50%;
+    bottom: 6%;
+    transform: translate(-50%, 0%);
+}
+
+.avatar.a6 {
+    left: 6%;
+    bottom: 18%;
+    transform: translate(0%, 0%);
+}
+
+.avatar.a7 {
+    left: 6%;
+    top: 55%;
+    transform: translate(0%, -50%);
+}
+
+.avatar.a8 {
+    left: 16%;
+    top: 22%;
+    transform: translate(0%, -20%);
+}
+
+/* responsive: reduce orbit on small screens and stack under text */
+@media (max-width: 991.98px) {
+    .orbit {
+        width: min(340px, 82vw);
+        height: min(340px, 82vw);
+        margin-top: 0.5rem;
+    }
+
+    .features-list .feature-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .center-dot {
+        width: 64px;
+        height: 64px;
+    }
+}
+
+/* small screens: stack content (text above orbit) */
+@media (max-width: 767.98px) {
+    .hire-section {
+        padding-top: 2.5rem;
+        padding-bottom: 2.5rem;
+    }
+
+    .avatar {
+        border-width: 3px;
+    }
+
+    .features-list .feature-icon {
+        margin-top: 4px;
+    }
+}
+
+/* keep layout from overflowing horizontally */
+.hire-section,
+.hire-section * {
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+/* Top small action bar under main navbar */
+.top-action-bar {
+    background-color: #F6F8FF;
+    border-bottom: 1px solid rgba(16, 24, 40, 0.04);
+    font-size: 0.95rem;
+}
+
+.top-actions {
+    display: flex;
+    gap: 2.25rem;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+}
+
+.top-actions .action-item {
+    color: #222;
+    white-space: nowrap;
+}
+
+.top-actions .action-item svg {
+    color: #6b7786;
+}
+
+@media (max-width: 767.98px) {
+    .top-actions {
+        gap: 1rem;
+        font-size: 0.92rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .top-actions .action-item {
+        padding: 6px 0;
+    }
+
+    .top-actions .btn {
+        padding: .35rem .9rem;
+        font-size: .86rem;
+    }
+}
